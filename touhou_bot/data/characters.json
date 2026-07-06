@@ -1,0 +1,22 @@
+[
+  {"name": "博丽灵梦", "english": "Hakurei Reimu", "species": "人类", "ability": "飞行能力", "game": "东方灵异传"},
+  {"name": "雾雨魔理沙", "english": "Kirisame Marisa", "species": "人类", "ability": "使用魔法的能力", "game": "东方灵异传"},
+  {"name": "蕾米莉亚·斯卡蕾特", "english": "Remilia Scarlet", "species": "吸血鬼", "ability": "操纵命运的能力", "game": "东方红魔乡"},
+  {"name": "芙兰朵露·斯卡蕾特", "english": "Flandre Scarlet", "species": "吸血鬼", "ability": "破坏一切的能力", "game": "东方红魔乡"},
+  {"name": "十六夜咲夜", "english": "Izayoi Sakuya", "species": "人类", "ability": "操纵时间的能力", "game": "东方红魔乡"},
+  {"name": "帕秋莉·诺蕾姬", "english": "Patchouli Knowledge", "species": "魔女", "ability": "操纵七曜魔法的能力", "game": "东方红魔乡"},
+  {"name": "琪露诺", "english": "Cirno", "species": "妖精", "ability": "操纵冷气的能力", "game": "东方红魔乡"},
+  {"name": "红美铃", "english": "Hong Meiling", "species": "人类", "ability": "使用华人气功的能力", "game": "东方红魔乡"},
+  {"name": "小野塚小町", "english": "Onozuka Komachi", "species": "死神", "ability": "操纵距离的能力", "game": "东方花映塚"},
+  {"name": "四季映姬·夜摩仙那度", "english": "Shikieiki Yamaxanadu", "species": "阎魔", "ability": "判断是非黑白的能力", "game": "东方花映塚"},
+  {"name": "八云紫", "english": "Yakumo Yukari", "species": "妖怪", "ability": "操纵境界的能力", "game": "东方妖妖梦"},
+  {"name": "西行寺幽幽子", "english": "Saigyouji Yuyuko", "species": "幽灵", "ability": "操纵死亡的能力", "game": "东方妖妖梦"},
+  {"name": "魂魄妖梦", "english": "Konpaku Youmu", "species": "半人半灵", "ability": "使用剑术的能力", "game": "东方妖妖梦"},
+  {"name": "八意永琳", "english": "Yagokoro Eirin", "species": "月之民", "ability": "制药的能力", "game": "东方永夜抄"},
+  {"name": "蓬莱山辉夜", "english": "Houraisan Kaguya", "species": "月之民", "ability": "操纵永远的能力", "game": "东方永夜抄"},
+  {"name": "铃仙·优昙华院·因幡", "english": "Reisen Udongein Inaba", "species": "月兔", "ability": "操纵狂气的能力", "game": "东方永夜抄"},
+  {"name": "因幡帝", "english": "Inaba Tewi", "species": "妖怪兔", "ability": "赋予幸运的能力", "game": "东方永夜抄"},
+  {"name": "射命丸文", "english": "Shameimaru Aya", "species": "鸦天狗", "ability": "操纵风的能力", "game": "东方风神录"},
+  {"name": "东风谷早苗", "english": "Kochiya Sanae", "species": "人类", "ability": "引发奇迹的能力", "game": "东方风神录"},
+  {"name": "圣白莲", "english": "Hijiri Byakuren", "species": "魔法僧侣", "ability": "使用魔法的能力", "game": "东方星莲船"}
+]

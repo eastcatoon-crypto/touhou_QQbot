@@ -1,0 +1,22 @@
+[
+  {"name": "梦想天生", "owner": "博丽灵梦", "difficulty": "Lunatic", "game": "东方永夜抄"},
+  {"name": "恋符「Master Spark」", "owner": "雾雨魔理沙", "difficulty": "Hard", "game": "东方永夜抄"},
+  {"name": "神枪「冈格尼尔之枪」", "owner": "蕾米莉亚·斯卡蕾特", "difficulty": "Hard", "game": "东方永夜抄"},
+  {"name": "月符「月之密境」", "owner": "十六夜咲夜", "difficulty": "Normal", "game": "东方永夜抄"},
+  {"name": "境界「永夜四重结界」", "owner": "八云紫", "difficulty": "Lunatic", "game": "东方永夜抄"},
+  {"name": "火符「Agni Shine」", "owner": "琪露诺", "difficulty": "Easy", "game": "东方永夜抄"},
+  {"name": "水符「Princess Undine」", "owner": "琪露诺", "difficulty": "Normal", "game": "东方永夜抄"},
+  {"name": "木符「Sylphy Horn」", "owner": "琪露诺", "difficulty": "Easy", "game": "东方永夜抄"},
+  {"name": "土符「Lazy Trilithon」", "owner": "琪露诺", "difficulty": "Normal", "game": "东方永夜抄"},
+  {"name": "金符「Metal Fatigue」", "owner": "琪露诺", "difficulty": "Normal", "game": "东方永夜抄"},
+  {"name": "禁忌「红之魔法」", "owner": "芙兰朵露·斯卡蕾特", "difficulty": "Lunatic", "game": "东方永夜抄"},
+  {"name": "秘符「秘弹之黄昏」", "owner": "因幡帝", "difficulty": "Hard", "game": "东方永夜抄"},
+  {"name": "无限之剑制", "owner": "魂魄妖梦", "difficulty": "Hard", "game": "东方永夜抄"},
+  {"name": "人符「现世斩」", "owner": "魂魄妖梦", "difficulty": "Normal", "game": "东方妖妖梦"},
+  {"name": "鬼符「鬼气狂澜」", "owner": "星熊勇仪", "difficulty": "Hard", "game": "东方地灵殿"},
+  {"name": "力符「怪力乱神」", "owner": "星熊勇仪", "difficulty": "Normal", "game": "东方地灵殿"},
+  {"name": "光符「净罪之光」", "owner": "圣白莲", "difficulty": "Hard", "game": "东方星莲船"},
+  {"name": "魔符「星屑幻想」", "owner": "雾雨魔理沙", "difficulty": "Easy", "game": "东方永夜抄"},
+  {"name": "时符「Private Square」", "owner": "十六夜咲夜", "difficulty": "Hard", "game": "东方永夜抄"},
+  {"name": "龙玉「光辉之龙玉」", "owner": "铃仙·优昙华院·因幡", "difficulty": "Normal", "game": "东方永夜抄"}
+]
